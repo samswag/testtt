@@ -23,11 +23,12 @@ Expenses will be paid to your local bank, accepted payment methods (for non-Nige
 
 ## Tracking your expenses
 
-You will need access to the [expenses folder](https://drive.google.com/drive/folders/12nmfXKsLdxx0bDPmIf_xOaylP82aEbZs?usp=sharing) on Google Drive and [expense log](https://docs.google.com/spreadsheets/d/1OXQcCQ3FDHxbxTb-796xf1yPVuF3ipDP8g7UcbaLmm8/edit?usp=sharing) on Google Spreadsheets. Kindly contact _Bolaji#3828_ or _Edidiong#5608_ on [Discord](https://discord.gg/8STPZzN) to request access.
+You will need access to the [expenses folder](https://drive.google.com/drive/folders/12nmfXKsLdxx0bDPmIf_xOaylP82aEbZs?usp=sharing) on Google Drive and [expense log](https://docs.google.com/spreadsheets/d/1OXQcCQ3FDHxbxTb-796xf1yPVuF3ipDP8g7UcbaLmm8/edit?usp=sharing) on Google Spreadsheets. Kindly contact _Bolaji#3828_ or _Edidiong#5608_ on [Discord](https://discord.gg/8STPZzN) to request access. Kindly follow the steps below to submit your expenses report:
 
-- Ensure your event issue is open at https://github.com/oscafrica/chapter-leads-hub.
-- Ensure your expense request is approved.
-- Keep all receipts and proof of purchases.
-- Create a new folder in this [expenses folder](https://drive.google.com/drive/folders/12nmfXKsLdxx0bDPmIf_xOaylP82aEbZs?usp=sharing) with the title format: **YOUR CHAPTER NAME - DATE OF EVENT**
-- Upload all receipts to the folder you created with the title format: **YOUR NAME - MERCHANT NAME - DATE OF PURCHASE**
-- Fill out a row in this [expense log document](https://docs.google.com/spreadsheets/d/1OXQcCQ3FDHxbxTb-796xf1yPVuF3ipDP8g7UcbaLmm8/edit?usp=sharing).
+1. Ensure your event issue is open at https://github.com/oscafrica/chapter-leads-hub.
+2. Ensure your expense request is approved.
+3. Keep all receipts and proof of purchases.
+4. Create a new folder in this [expenses folder](https://drive.google.com/drive/folders/12nmfXKsLdxx0bDPmIf_xOaylP82aEbZs?usp=sharing) with your chapter name (e.g, OSCA Kumasi).
+5. For each event, create a new folder in the chapter folder created above with the title format: **YOUR CHAPTER NAME - DATE OF EVENT**
+6. Upload all receipts to the folder you created with the title format: **YOUR NAME - MERCHANT NAME - DATE OF PURCHASE**
+7. Fill out a row in this [expense log document](https://docs.google.com/spreadsheets/d/1OXQcCQ3FDHxbxTb-796xf1yPVuF3ipDP8g7UcbaLmm8/edit?usp=sharing).
