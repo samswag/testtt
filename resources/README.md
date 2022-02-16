@@ -24,10 +24,12 @@ A curated list of useful links, tools and resources to help you become a succesf
 - [OSCA's newsletter](https://blog.oscafrica.org/newsletter)
 - [Community code of conduct](https://docs.oscafrica.org/about/community-code-of-conduct)
 - [Chapter Leads onboarding guide](https://docs.oscafrica.org/community/chapters/chapter-leads-onboarding-guide)
-- [Design guidelines](https://github.com/oscafrica/Design/blob/master/Chapters%20Program/OSCA%20Chapters%20Design%20Guide.pdf)
+- [Design guidelines](https://docs.oscafrica.org/community/chapters/chapters-design-guide)
+- [Figma design templates](https://www.figma.com/file/atQHthWiF64yYsa1l5JexB/Templates?node-id=0%3A1)
 - [Design assets](https://github.com/oscafrica/Design/tree/master/Brand%20Assets)
 - [Events sponsorships guide](https://github.com/oscafrica/chapter-leads-hub/blob/master/docs/sponsorship.md)
 - [Expenses guidelines](https://github.com/oscafrica/chapter-leads-hub/blob/master/docs/expenses.md)
+- [Budget template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing)
 - [Post event template](https://github.com/oscafrica/chapter-leads-hub/blob/master/docs/post-event-template.md)
 
 ## External Useful Links
