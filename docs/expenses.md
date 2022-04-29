@@ -11,9 +11,9 @@ Open Source Community Africa will sponsor or reimburse a Chapter Lead for approv
 
 ## Getting approval for a sponsorship
 
-Before your expense is approved, an estimate must be provided. However, this estimate does not have to be exact but should be a good approximation of the cost. 
+Before your expense is approved, an estimate must be provided. However, this estimate does not have to be exact but should be a good approximation of the cost. Kindly duplicate [this template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing)) and use as a guide to prepare your budget estimate.
 
-Once you have worked out an estimate of the cost, include it in your issue and when you fill the sponsorship request form. OSCA's Finance or Community Manager will then comment to approve or ask further questions.
+Once you have worked out an estimate of the cost and prepared a budget, include it in your issue and when you fill the sponsorship request form. OSCA's Finance or Community Manager will then comment to approve or ask further questions.
 
 ## Sponsorship note
 
