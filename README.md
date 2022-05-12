@@ -5,7 +5,7 @@ OSCA Chapter Leads will use this repository for:
 - Discussing and planning chapter activities.
 - Requesting help, support, or materials from Open Source Community Africa. 
 - Tracking and talking about the activities you are organizing.
-- Exploring the docs for the onboarding guide, design assets, expenses guide, and sponsorship information.
+- Exploring the docs for the onboarding guide, design assets, expenses guide, and sponsorship guide.
 - Anything else a Chapter Lead needs to be successful.
 
 ## How it works:
