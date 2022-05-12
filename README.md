@@ -17,19 +17,24 @@ OSCA Chapter Leads will use this repository for:
 - 👍 Submit your post event or expense report.
 - ✅ Your issues will be closed.
 
-## Rules and useful links
+## Important rules
 
 - Please read the [**chapter leads onboarding guide**](https://docs.oscafrica.org/community/chapters/chapter-leads-onboarding-guide) if you haven't already.
 - We need **2 weeks minimum and 3 weeks maximum notice** to approve proposed events.
 - We need **21 days maximum notice** to provide financial/other kinds of support for your request.
-- Here are a list of [curated links, tools and resources](/resources), kindly check them out.
-- Here are the [guidelines around sponsorships](/docs/sponsorship.md), kindly check them out before opening an issue.
-- Here are the [guidelines around expenses](/docs/expenses.md), kindly check them out before opening an issue.
-- If you require sponsorship for your event, kindly check out this [Event Budget Template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing), make a copy of the file, and use it to prepare your budget.
 
-## Here's a Request Example:
+## Useful links
+
+- The list of [curated links, tools and resources](/resources).
+- [Guidelines around sponsorships](/docs/sponsorship.md). Kindly check them out before opening an issue.
+- [Guidelines around expenses](/docs/expenses.md). Kindly check them out before opening an issue.
+- [Event Budget Template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing). If you require sponsorship for your event, kindly make a copy of the file, and use it to prepare your budget.
+
+## Here's an example of how to submit a request:
 
 Let's say you want to host a workshop on "Introduction to Open Source" for your chapter in Lagos State, Nigeria.
+
+<br />
 
 🎖 **Open an issue**
 
@@ -41,7 +46,7 @@ You will then add the labels "Nigeria" (Your location) and "Workshop" (Event Typ
 
 ⏳ **Review and feedback**
 
-A community manager will respond to your request. Once reviewed, your event will be approved or rejected.
+A community manager will respond to your request. Once reviewed, your event will be approved, rejected, or some feedback will be shared for changes.
 
 🗣 **Publicize the event**
 
