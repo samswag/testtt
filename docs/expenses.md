@@ -1,4 +1,4 @@
-# Expense Guidelines
+# Expense Guidelines 🧾
 
 All expenses must be approved **before** the event. Expenses not approved before spending will not be reimbursed.
 
