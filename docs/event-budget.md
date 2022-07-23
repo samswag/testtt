@@ -44,4 +44,6 @@ These are the categories of events by estimated number of attendees for each cha
 4. T-shirts ($5 for 5, 10, 20 people)
 5. Logistics ($5)
 
+---
+
 That's all! 👍🏾
