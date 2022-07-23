@@ -12,9 +12,9 @@ This document outlines the budget requirements for all chapter activities. Kidnl
 
 These are the categories of events by estimated number of attendees for each chapter activity:
 
-- **2️⃣0️⃣G**
-- **5️⃣0️⃣G**
-- **1️⃣0️⃣0️⃣G**
+- Group 20
+- Group 50
+- Group 100
 
 ## Type of Events
 
