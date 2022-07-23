@@ -35,4 +35,6 @@ You will need access to the [expenses folder](https://drive.google.com/drive/fol
 6. Upload all receipts to the folder you created with the title format: **YOUR NAME - MERCHANT NAME - DATE OF PURCHASE**
 7. Fill out a row in this [expense log document](https://docs.google.com/spreadsheets/d/1OXQcCQ3FDHxbxTb-796xf1yPVuF3ipDP8g7UcbaLmm8/edit?usp=sharing).
 
+---
+
 That's all! 👍🏾
