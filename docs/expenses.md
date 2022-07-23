@@ -9,9 +9,11 @@ Open Source Community Africa will sponsor or reimburse a Chapter Lead for approv
 - Small costs of running an event (e.g., light refreshment or logistics)
 - Reuseable materials for multiple events (e.g., a roll-up banner)
 
+Kindly check the [event budget](./event-budget) document to see the list of approved budget items and their costs.
+
 ## Getting approval for a sponsorship
 
-Before your expense is approved, an estimate must be provided. However, this estimate does not have to be exact but should be a good approximation of the cost. Kindly duplicate [this template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing) and use as a guide to prepare your budget estimate.
+Before your expense is approved, an estimate must be provided. However, this estimate does not have to be exact but should be a good approximation of the cost. Kindly duplicate [this budget template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing) and use as a guide to prepare your budget estimate.
 
 Once you have worked out an estimate of the cost and prepared a budget, include it when you fill the sponsorship request form in the event issue template. OSCA's Finance or Community Manager will then comment to approve or ask further questions.
 
@@ -19,7 +21,7 @@ Once you have worked out an estimate of the cost and prepared a budget, include 
 
 It's important to remember that the budget available for sponsorship is limited and you should do your best to use it responsibly. Help us help you by spending responsibly. Please note, we need **21 days' notice at maximum** to provide any form of sponsorship.
 
-Expenses will be paid to your local bank, accepted payment methods (for non-Nigerians), or reimbursed via [Open Collective](https://opencollective.com/osca). Once your expense has been approved, OSCA's Finance or Community Manager will communicate the estimated time of arrival of the funds. When you make purchases, ensure to keep all receipts and proof of purchase. You will need them to follow the steps in the next section.
+Expenses will be paid to your local bank, other accepted payment methods (for non-Nigerians), or reimbursed via [Open Collective](https://opencollective.com/osca). Once your expense has been approved, OSCA's Finance or Community Manager will communicate the estimated time of arrival of the funds. When you make purchases, ensure to keep all receipts and valid proof of purchase. You will need them to follow the steps in the next section.
 
 ## Tracking your expenses
 
