@@ -9,7 +9,7 @@ Open Source Community Africa will sponsor or reimburse a Chapter Lead for approv
 - Small costs of running an event (e.g., light refreshment or logistics)
 - Reuseable materials for multiple events (e.g., a roll-up banner)
 
-Kindly check the [event budget](./event-budget) document to see the list of approved budget items and their costs.
+Kindly check the [event budget](./event-budget.md) document to see the list of approved budget items and their costs.
 
 ## Getting approval for a sponsorship
 
