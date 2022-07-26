@@ -46,6 +46,7 @@ _Tell us how Open Source Community Africa can help with this event._
 **Before the event**: 
 - [ ] Your event is approved.
 - [ ] Your event's RSVP page has been created.
+- [ ] [FOR NON-NIGERIANS] You have submitted an invoice expense request [to Open Collective](https://opencollective.com/osca/expenses/new) ([learn how to](https://docs.opencollective.com/help/expenses-and-getting-paid/submitting-expenses)) using your event name as the expense title.
 - [ ] You have received your sponsorship (if requested).
 
 **After the event**:  
