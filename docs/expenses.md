@@ -13,7 +13,7 @@ Kindly check the [event budget](./event-budget.md) document to see the list of a
 
 ## Getting approval for a sponsorship
 
-Before your expense is approved, an estimate must be provided. However, this estimate does not have to be exact but should be a good approximation of the cost. Kindly duplicate [this budget template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing) and use as a guide to prepare your budget estimate.
+Before your expense is approved, an estimate must be provided. However, this estimate does not have to be exact but should be a good approximation of the cost. Kindly duplicate [this budget template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing) and use as a guide to prepare your budget estimate in your local currency.
 
 Once you have worked out an estimate of the cost and prepared a budget, include it when you fill the sponsorship request form in the event issue template. OSCA's Finance or Community Manager will then comment to approve or ask further questions.
 
