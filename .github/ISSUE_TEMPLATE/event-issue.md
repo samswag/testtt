@@ -28,7 +28,7 @@ _Please complete all applicable._
 - **Event time**: _hour:minute period (timezone)_
 - **Event duration**:
 - **Event location**:
-- **Estimated number of attendees**: 
+- **Estimated number of attendees** (keeping the [event groups](https://github.com/oscafrica/chapter-leads-hub/blob/master/docs/event-budget.md#event-groups) in mind):
 
 ## How does this benefit your chapter?
 _Please let us know why we should approve this event._
