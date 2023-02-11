@@ -28,7 +28,7 @@ OSCA Chapter Leads will use this repository for:
 - The list of [curated links, tools and resources](/resources).
 - [Guidelines around sponsorships](/docs/sponsorship.md). Kindly check them out before opening an issue.
 - [Guidelines around expenses](/docs/expenses.md). Kindly check them out before opening an issue.
-- [Event Budget Template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing). If you require sponsorship for your event, kindly make a copy of the file, and use it to prepare your budget.
+- Event budget/invoice template [for Nigerians](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing) and [for Non-Nigerians](https://docs.google.com/spreadsheets/d/1Mv8asN_DGZE69g5XsMzoxaRNQ7e5mcHSliFcpGjrM54/edit?usp=sharing). If you require sponsorship for your event, kindly make a copy of the file, and use it to prepare your budget.
 
 ## Here's an example of how to submit a request:
 
