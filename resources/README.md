@@ -41,7 +41,9 @@ A curated list of useful links, tools and resources to help you become a succesf
 
 ## Virtual Event Hosting tools
 
+- [Jitsi](https://meet.jit.si)
 - [Google Meets](https://meets.google.com)
+- [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software)
 - [Butter](https://butter.us)
 - [Zoom](https://zoom.us)
 - [Streamyard](https://streamyard.com)
@@ -51,31 +53,31 @@ A curated list of useful links, tools and resources to help you become a succesf
 
 ## Event Banner Design Tools
 
-- [Canva](https://www.canva.com)
-- [Figma](https://www.figma.com)
-- [BeFunky](https://www.befunky.com)
-- [PicMonkey](https://www.picmonkey.com)
+- [Canva](https://canva.com)
+- [Figma](https://figma.com)
+- [BeFunky](https://befunky.com)
+- [PicMonkey](https://picmonkey.com)
 
 ## RSVP Tools
 
 - [Google forms](https://forms.google.com)
-- [Typeform](https://www.typeform.com)
+- [Typeform](https://typeform.com)
 - [SplashThat](https://splashthat.com)
 - [Rsvpify](https://rsvpify.com)
 
 ## Q/A and Games Tools
 
-- [Slido](https://www.sli.do)
+- [Slido](https://sli.do)
 - [PigeonHole](https://pigeonholelive.com)
 - [Kahoot](https://kahoot.it)
-- [Games For Online Events and Virtual Conferences](https://www.marketjs.com/games-for-online-events-virtual-conference-and-exhibitions)
+- [Games For Online Events and Virtual Conferences](https://marketjs.com/games-for-online-events-virtual-conference-and-exhibitions)
 
 ## Slide/presentation Tools
 
-- [Google slides](https://slides.google.com)
+- [Google Slides](https://slides.google.com)
 - [Slides.com](https://slides.com/bolajiayodeji)
 - [Speakerdeck](https://speakerdeck.com)
-- [Keynote](https://www.apple.com/keynote)
+- [Keynote](https://apple.com/keynote)
 
 ## Diversity Resources
 
