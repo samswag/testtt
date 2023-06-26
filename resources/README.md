@@ -38,6 +38,7 @@ A curated list of useful links, tools and resources to help you become a succesf
 - [How to have great inclusive audio at your event](https://github.com/njt/event-audio)
 - [30 Creative Event Promotion Ideas to Increase Attendance](https://www.eventbrite.com/blog/creative-event-promotion-ideas-ds00/)
 - [How to Contribute to Open Source](https://opensource.guide/how-to-contribute)
+- [Apply for jetbrains free license for your community](https://www.jetbrains.com/community/user-groups/)
 
 ## Virtual Event Hosting tools
 
