@@ -68,6 +68,7 @@ A curated list of useful links, tools, and resources to help you become a succes
 - [Lu.ma](https://lu.ma)
 - [Meetabit](https://meetabit.com/)
 - [Kommunity](https://kommunity.com/)
+- [Oddcircles](https://www.oddcircles.com/)
 
 ## Q/A and Games Tools
 
