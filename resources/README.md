@@ -66,6 +66,8 @@ A curated list of useful links, tools, and resources to help you become a succes
 - [SplashThat](https://splashthat.com)
 - [Rsvpify](https://rsvpify.com)
 - [Lu.ma](https://lu.ma)
+- [Meetabit](https://meetabit.com/)
+- [Kommunity](https://kommunity.com/)
 
 ## Q/A and Games Tools
 
