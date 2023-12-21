@@ -67,7 +67,8 @@ A curated list of useful links, tools, and resources to help you become a succes
 - [Rsvpify](https://rsvpify.com)
 - [Lu.ma](https://lu.ma)
 - [Meetabit](https://meetabit.com/)
-- [Kommunity](https://kommunity.com/)
+- [Kommunity](https://kommunity.com/) - Best
+- [Downtomeet](https://www.downtomeet.com/) - Best
 - [Oddcircles](https://www.oddcircles.com/)
 
 ## Q/A and Games Tools
