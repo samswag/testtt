@@ -43,6 +43,7 @@ A curated list of useful links, tools, and resources to help you become a succes
 ## Virtual Event Hosting tools
 
 - [Jitsi](https://meet.jit.si)
+- [BigBlueButton](https://bigbluebutton.org)
 - [Google Meets](https://meets.google.com)
 - [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software)
 - [Butter](https://butter.us)
@@ -66,10 +67,10 @@ A curated list of useful links, tools, and resources to help you become a succes
 - [SplashThat](https://splashthat.com)
 - [Rsvpify](https://rsvpify.com)
 - [Lu.ma](https://lu.ma)
-- [Meetabit](https://meetabit.com/)
-- [Kommunity](https://kommunity.com/) - Best
-- [Downtomeet](https://www.downtomeet.com/) - Best
-- [Oddcircles](https://www.oddcircles.com/)
+- [Meetabit](https://meetabit.com)
+- [Kommunity](https://kommunity.com)
+- [Downtomeet](https://www.downtomeet.com)
+- [Oddcircles](https://www.oddcircles.com)
 
 ## Q/A and Games Tools
 
