@@ -36,11 +36,12 @@ A curated list of useful links, tools, and resources to help you become a succes
 
 - [Building Welcoming Communities](https://opensource.guide/building-community)
 - [How to have great inclusive audio at your event](https://github.com/njt/event-audio)
-- [30 Creative Event Promotion Ideas to Increase Attendance](https://www.eventbrite.com/blog/creative-event-promotion-ideas-ds00/)
+- [30 Creative Event Promotion Ideas to Increase Attendance](https://www.eventbrite.com/blog/creative-event-promotion-ideas-ds00)
 - [How to Contribute to Open Source](https://opensource.guide/how-to-contribute)
-- [Apply for JetBrains free license for your community](https://www.jetbrains.com/community/user-groups/)
+- [Apply for JetBrains free license for your community](https://www.jetbrains.com/community/user-groups)
+- [The Legal Side of Open Source](https://opensource.guide/legal)
 
-## Virtual Event Hosting tools
+## Virtual Event Hosting Tools
 
 - [Jitsi](https://meet.jit.si)
 - [BigBlueButton](https://bigbluebutton.org)
