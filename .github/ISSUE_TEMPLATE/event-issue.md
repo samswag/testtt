@@ -42,13 +42,13 @@ _Tell us how Open Source Community Africa can help with this event._
 **Before you post the issue**: 
 - [ ] You have followed the issue title format.
 - [ ] You have applied the correct labels (Country, Type of Event, Requests).
-- [ ] You have created a budget for your event using [this template](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing) (if needed).
+- [ ] You have created a budget for your event using [this template](https://docs.google.com/document/d/1yXRG1sqZSpsU7OhHQhzCDzBHkeTUVgVRlscYvkNGNLg) (if needed).
 - [ ] You have completed the [request form](https://bit.ly/osca-cl-request) (if you need sponsorship).
 
 **Before the event**: 
 - [ ] Your event is approved.
 - [ ] Your event's RSVP page has been created.
-- [ ] [FOR NON-NIGERIANS] You have submitted an invoice expense request [to Open Collective](https://opencollective.com/osca/expenses/new) ([learn how to](https://docs.opencollective.com/help/expenses-and-getting-paid/submitting-expenses)) using your event issue title (the same format) as the expense title.
+- [ ] [FOR NON-NIGERIANS] You have submitted an invoice expense request [to Open Collective](https://opencollective.com/osca/projects/osca-community/expenses/new) ([learn how to](https://docs.opencollective.com/help/expenses-and-getting-paid/submitting-expenses)) using your event issue title (the same format) as the expense title.
 - [ ] [FOR NIGERIANS] You're waiting and will give our financial manager some time to process and send your request via local bank transfers.
 - [ ] You have received your sponsorship (if requested).
 
