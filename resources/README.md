@@ -54,6 +54,14 @@ A curated list of useful links, tools, and resources to help you become a succes
 - [Twitter Spaces](https://help.twitter.com/en/using-twitter/spaces)
 - [Spotify Greenroom](https://spotify.com/us/greenroom)
 
+## Virtual Event Recording Tools
+
+- [Screencastify (Chrome Extension)](https://chromewebstore.google.com/detail/screencastify-screen-vide/mmeijimgabbpbgpdklnllpncmdofkcpn?pli=1)
+- [Screen Recorder (Chrome Extension)](https://chromewebstore.google.com/detail/screen-recorder/hniebljpgcogalllopnjokppmgbhaden?pli=1)
+- [tl;dv.io | AI Meeting Notetaker](https://tldv.io)
+- [OBS Studio](https://obsproject.com)
+- [QuickTime Player (Mac)](https://support.apple.com/en-ng/106375)
+
 ## Event Banner Design Tools
 
 - [Canva](https://canva.com)
