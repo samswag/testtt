@@ -1,48 +1,51 @@
-# Event Budget 📝
+# Event Budget 💰
 
-This document outlines the budget requirements for all chapter activities. Kidnly ensure to read the [expense guidelines](./expenses.md) before proceeding.
+This document outlines the budget requirements for all chapter activities. Kindly ensure to read the [expense guidelines](./expenses.md) before proceeding.
 
-⚠️ Some quick notes:
+## ⚠️ Important Notes
 
-- Every chapter will host an event at least once 3 months a year.
-- Each chapter should have 4 events in a year (12 months) including the OSFX.
-- Chapters budget will vary per group and event case as described below.
+- We use the USD currency as a benchmark for the budget estimates, but your budget for each event will be prepared first in your local currency.
+- Every chapter will host a minimum of three **campaign-based events** (one virtual and two physical) every year, including the OSFX.
+- You are allowed to host as many virtual events as you desire and your community needs.
+- You can host more physical events beyond what OSCA is able to fund each year if you're able to secure partners to make it happen.
+- The OSFX (Open Source Festival Extended) events will only happen if the Open Source Festival happens that year and is subject to available funding.
+- For all virtual events, we spend only on internet costs for the host (if and where needed—**please do not request this if you do not need it**).
+- On average for all physical events, we spend on a one-time banner, food, stickers, logistics, and conditional venue (all with expected max. numbers).
+- The chapter's campaign events budget will vary per group size, as described in the sections below.
 
 ## Event Groups
 
 These are the categories of events by estimated number of attendees for each chapter activity:
 
-- Group 20
-- Group 50
-- Group 100
+- **20G** (Group of 20 attendees).
+- **50G** (Group of 50 attendees).
+- **100G** (Group of 100 attendees).
 
 ## Type of Events
 
-- Virtual events
-- Physical events
-- Open Source Festival Extended (OSFX)
+- Virtual events.
+- Physical events.
+- Open Source Festival Extended (OSFX).
 
-### Budget (Virtual Events)
+### Budget (C2 Physical Event)
 
-1. Internet for host ($5)
-2. Internet for speaker ($5 each for 2 - 4 speakers max)
-3. Prizes ($2 each for 10 people max)
+| Item | Price |
+| - | - |
+| Venue | $60 |
+| Food (rice/protein, water, and soda) | $3 (for each group) |
+| Stickers | $4 |
+| Roll-up stand | $50 (one-time for those who do not have one already) |
+| T-shirts | $5 (for each group) |
+| Logistics | $5 |
 
-### Budget (Physical Events)
+### Budget (C3 Physical Event)
 
-1. Venue ($85)
-2. Food: Meatpie, water, and soda ($2 each for 20G, 50G, 100G)
-3. Roll-up stand ($50)
-4. Stickers ($4)
-5. Logistics ($5)
-
-### Budget (OSF Extended)
-
-1. Venue ($85)
-2. Food: Rice, protein, water, and soda ($2 for 20G, 50G, 100G)
-3. Stickers ($4)
-4. T-shirts ($5 for 5, 10, 20 people)
-5. Logistics ($5)
+| Item | Price |
+| - | - |
+| Venue | $60 |
+| Food (meatpie, water, and soda) | $2 (for each group) |
+| Stickers | $4 |
+| Logistics | $5 |
 
 ---
 

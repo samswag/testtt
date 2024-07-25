@@ -14,7 +14,7 @@ _Any comments on the event venue? What worked well for you? Did you experience a
 
 ## The Good, Bad, and Ugly 🔴
 
-_Did all your plans before the event (schedule, budget, logistics, e.t.c) work well during the event? What didn't work well?_
+_Did all your plans before the event (schedule, budget, logistics, etc.) work well during the event? What didn't work well?_
 
 _Feel free to share your positive and negative experiences here with bullet points._
  
@@ -28,7 +28,7 @@ _What did you learn from organizing this event?_
 
 _Did attendees share any feedback? (Please ensure you have permission to use any attendee's comment(s))._
 
-*How and when did you get the feedback? (During the event, social media, after the event, feedback survey forms, e.t.c)* 
+*How and when did you get the feedback? (During the event, social media, after the event, feedback survey forms, etc.)* 
 
 ## Social Media Highlights ⚫️
 
