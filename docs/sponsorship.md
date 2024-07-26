@@ -25,9 +25,7 @@ We can't promise to support all the events that you request funding for. If you 
 
 ## Invoicing
 
-Expenses must be approved in advance. Please send us an overview of your budget during your event submission.
-
-After approval:
+Expenses must be approved in advance. Please send us an overview of your budget during your event submission. After approval:
 
 - OSCA will sponsor Chapter Leads for approved costs associated with a relevant event (Please keep your receipts).
 - Upon event completion, you will submit your expense receipts and proof of purchase.
