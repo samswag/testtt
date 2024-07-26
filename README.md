@@ -1,4 +1,10 @@
+<div align="center">
+
+<a href="https://oscafrica.org/discord"><img src="https://raw.githubusercontent.com/oscafrica/design/master/Brand%20Assets/Logo%20PNG%3ASVG/OSCA%20Logo_Colored.png" alt="OSCA's Logo" width='50px' height='auto'/></a>
+
 # Chapter Leads Hub 🎖
+
+</div>
 
 OSCA Chapter Leads will use this repository for:
 
