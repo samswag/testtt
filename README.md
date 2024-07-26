@@ -88,14 +88,14 @@ Here's an example of how to submit a request. Let's say you want to host a works
 </details>
 
 <details>
-  <summary>📜 Submit your Event Report</summary>
+  <summary>📜 Submit Your Event Report</summary>
   <br />
   
   After the event is completed, return to the created issue and submit a post-event report. Your report should include photos, relevant social media posts, reports, and any other details. To create the post-event report, use the [Post Event Template](/docs/post-event-template.md), submit the report as a comment under the issue, and submit any expenses by following the [Expenses Guidelines](/docs/expenses.md).
 </details>
 
 <details>
-  <summary>✅ The Issue will be Closed</summary>
+  <summary>✅ The Issue Will Be Closed</summary>
   <br />
 
   You have done well, mission complete!
