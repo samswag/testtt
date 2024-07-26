@@ -8,31 +8,34 @@ OSCA Chapter Leads will use this repository for:
 - Exploring the docs for the onboarding guide, design assets, expenses guide, and sponsorship guide.
 - Anything else a Chapter Lead needs to be successful.
 
-## How it works:
+## Quickstart
 
 - 🎖 Open an issue in this repository using the `Event Issue` template.
 - 🏷 Add the specific labels needed for your request.
 - ⏳ A community manager (Edidiong or Bolaji) will review and respond to your request.
 - 🎊 Host the event!
-- 👍 Submit your post event or expense report.
+- 👍 Submit your post-event or expense report.
 - ✅ Your issues will be closed.
 
-## Important rules
+## Important Rules
 
 - Please read the [**chapter leads onboarding guide**](https://docs.oscafrica.org/community/chapters/chapter-leads-onboarding-guide) if you haven't already.
 - We need **2 weeks minimum and 3 weeks maximum notice** to approve proposed events.
 - We need **21 days maximum notice** to provide financial/other kinds of support for your request.
 
-## Useful links
+## Important Files
 
-- The list of [curated links, tools and resources](/resources).
-- [Guidelines around sponsorships](/docs/sponsorship.md). Kindly check them out before opening an issue.
-- [Guidelines around expenses](/docs/expenses.md). Kindly check them out before opening an issue.
-- Event budget/invoice template [for Nigerians](https://docs.google.com/document/d/19gucY1Nx98h4FfhhZfm1WEQbzC3p2o-OEJPMuRoQ8XQ/edit?usp=sharing) and [for Non-Nigerians](https://docs.google.com/spreadsheets/d/1Mv8asN_DGZE69g5XsMzoxaRNQ7e5mcHSliFcpGjrM54/edit?usp=sharing). If you require sponsorship for your event, kindly make a copy of the file, and use it to prepare your budget.
+1. [Sponsorship](./docs/sponsorship.md) Guidelines.
+2. [Expenses](./docs/expenses.md) Guidelines.
+3. [Event Budget](./docs/event-budget.md) Guidelines.
+4. [Budget Template]().
+5. [Calendar](./docs/calendar.md).
+6. [Post Event Template](./docs/post-event-template.md)
+7. [Resources](./resources/README.md).
 
-## Here's an example of how to submit a request:
+## yo
 
-Let's say you want to host a workshop on "Introduction to Open Source" for your chapter in Lagos State, Nigeria.
+Here's an example of how to submit a request. Let's say you want to host a workshop on "Introduction to Open Source" for your chapter in Lagos State, Nigeria.
 
 <br />
 
