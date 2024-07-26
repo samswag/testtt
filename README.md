@@ -11,58 +11,86 @@ OSCA Chapter Leads will use this repository for:
 ## Quickstart
 
 - 🎖 Open an issue in this repository using the `Event Issue` template.
-- 🏷 Add the specific labels needed for your request.
-- ⏳ A community manager (Edidiong or Bolaji) will review and respond to your request.
+- 🏷 Add the specific labels needed for your request (especially one for the event type, city, and country).
+- ⏳ A community manager will review, respond to, and/or approve your request.
+- 📦 If requested, your support request will be processed.
 - 🎊 Host the event!
-- 👍 Submit your post-event or expense report.
+- 📜 Submit your post-event or expense report.
 - ✅ Your issues will be closed.
 
 ## Important Rules
 
 - Please read the [**chapter leads onboarding guide**](https://docs.oscafrica.org/community/chapters/chapter-leads-onboarding-guide) if you haven't already.
 - We need **2 weeks minimum and 3 weeks maximum notice** to approve proposed events.
-- We need **21 days maximum notice** to provide financial/other kinds of support for your request.
+- We need **21 days maximum notice** (three weeks) to provide financial/other kinds of support for your request.
 
 ## Important Files
 
 1. [Sponsorship](./docs/sponsorship.md) Guidelines.
 2. [Expenses](./docs/expenses.md) Guidelines.
 3. [Event Budget](./docs/event-budget.md) Guidelines.
-4. [Budget Template]().
+4. [Budget Template](https://bit.ly/3SmTFQa).
 5. [Calendar](./docs/calendar.md).
-6. [Post Event Template](./docs/post-event-template.md)
+6. [Post Event Template](./docs/post-event-template.md).
 7. [Resources](./resources/README.md).
 
-## yo
+## Submitting Event Requests
 
-Here's an example of how to submit a request. Let's say you want to host a workshop on "Introduction to Open Source" for your chapter in Lagos State, Nigeria.
+Here's an example of how to submit a request. Let's say you want to host a workshop on "Building Open Source Projects" for your chapter in Lagos State, Nigeria, you will do the following:
 
-<br />
+<details>
+  <summary>🎖 Open an Issue</summary>
+  <br />
 
-🎖 **Open an issue**
+  You will open an issue titled *"Building Open Source Projects | Lagos | 2021/10/13"*, and describe what you're planning to do as requested in the issue template. PLEASE DELETE ALL AND ONLY THE COMMENTS/QUOTES BELOW BEFORE SUBMITTING YOUR ISSUE (quotes started with **>** in the template).
+</details>
 
-You will open an issue titled *"Introduction to Open Source Workshop | Lagos | 2021/10/13"*, and describe what you're planning to do as requested in the issue template.
+<details>
+  <summary>🏷 Add Lables</summary>
+  <br />
 
-🏷 **Add lables**
+  You will then add the compulsory labels "Lagos" (Your City), "Nigeria" (Your Country), and "Workshop" (Event Type), alongside any other optional related tag(s). See all tags [here](https://github.com/oscafrica/chapter-leads-hub/labels).
+</details>
 
-You will then add the labels "Nigeria" (Your location) and "Workshop" (Event Type) to describe where you are and what you are organizing alongside any other related tag(s). See all tags [here](https://github.com/oscafrica/chapter-leads-hub/labels).
+<details>
+  <summary>⏳ Review and Feedback</summary>
+  <br />
 
-⏳ **Review and feedback**
+  A community manager (Edidiong or Bolaji) will respond to your request. Once reviewed, your event will be approved, or rejected, or some feedback will be shared for changes.
+</details>
 
-A community manager will respond to your request. Once reviewed, your event will be approved, rejected, or some feedback will be shared for changes.
+<details>
+  <summary>📦 Request Processing</summary>
+  <br />
 
-🗣 **Publicize the event**
+  If you request for financial sponsorship, we will begin processing the request through [Open Collective](https://opencollective.com/osca) or local systems available. We will aim to get the approved amount across before your event date.
+</details>
 
-Once your event is approved, create a banner for your event using the design guidelines, create an RSVP page with which you will collect important information from your attendees before the event, and share both with the global/local OSCA community on Discord and social media.
+<details>
+  <summary>🗣 Publicize the Event</summary>
+  <br />
 
-✨ **Host the event!**
+  Once your event is approved, create a banner for your event using the design guidelines (if you don't have one already), create an RSVP page with which you will collect important information from your attendees before the event, and share both with the global/local OSCA community on Discord and social media.
 
-After your event and request is approved, you will then proceed to host the workshop.
+</details>
 
-👍 **Submit your event report**
+<details>
+  <summary>🎊 Host the Event!</summary>
+  <br />
 
-After the event is completed, return to the created issue and submit a post event report. Your report should include photos, relevant social media posts, reports and any other details. To create the post event report, use the [Post Event Template](/docs/post-event-template.md), submit the report as a comment under the issue, and submit any expenses by following the [Expense submission guideline](/docs/expenses.md).
+  Now you can proceed to host the workshop.
+</details>
 
-✅ **The issue will be closed**
+<details>
+  <summary>📜 Submit your Event Report</summary>
+  <br />
+  
+  After the event is completed, return to the created issue and submit a post-event report. Your report should include photos, relevant social media posts, reports, and any other details. To create the post-event report, use the [Post Event Template](/docs/post-event-template.md), submit the report as a comment under the issue, and submit any expenses by following the [Expenses Guidelines](/docs/expenses.md).
+</details>
 
-You have done well, mission complete!
+<details>
+  <summary>✅ The Issue will be Closed</summary>
+  <br />
+
+  You have done well, mission complete!
+</details>
