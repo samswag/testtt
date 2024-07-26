@@ -1,5 +1,7 @@
 # Expense Guidelines 🧾
 
+At Open Source Community Africa, we are transparent and manage all processes of expenses and sponsorships via our [Open Collective](https://opencollective.com/osca). You are not allowed to create anything new for your financing. All you need to do is keep records of your expenses and submit them accordingly. Suppose you need to receive sponsorship from external entities; you can receive them in your personal bank account (keep receipts and report to your community manager about this) or contact your community manager for details about receiving through the Collective.
+
 All expenses must be approved **before** the event. Expenses not approved before spending will not be reimbursed.
 
 ## What Can Be Sponsored?
