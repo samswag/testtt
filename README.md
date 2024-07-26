@@ -25,13 +25,14 @@ OSCA Chapter Leads will use this repository for:
 
 ## Important Files
 
-1. [Sponsorship](./docs/sponsorship.md) Guidelines.
-2. [Expenses](./docs/expenses.md) Guidelines.
-3. [Event Budget](./docs/event-budget.md) Guidelines.
-4. [Budget Template]().
-5. [Calendar](./docs/calendar.md).
-6. [Post Event Template](./docs/post-event-template.md)
-7. [Resources](./resources/README.md).
+1. [Design](./docs/design.md) Guidelines.
+2. [Sponsorship](./docs/sponsorship.md) Guidelines.
+3. [Expense](./docs/expenses.md) Guidelines.
+4. [Event Budget](./docs/event-budget.md) Guidelines.
+5. [Budget Template]().
+6. [Calendar](./docs/calendar.md).
+7. [Post Event Template](./docs/post-event-template.md)
+8. [Resources](./resources/README.md).
 
 ## yo
 
