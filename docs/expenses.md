@@ -13,7 +13,7 @@ Kindly check the [event budget](./event-budget.md) document to see the list of a
 
 ## Getting Approval for a Sponsorship
 
-Before your expense is approved, an estimate must be provided. However, this estimate does not have to be exact but should be a good approximation of the cost. Kindly use [this budget template](https://docs.google.com/document/d/1yXRG1sqZSpsU7OhHQhzCDzBHkeTUVgVRlscYvkNGNLg) as a guide to prepare your budget estimate in your local currency.
+Before your expense is approved, an estimate must be provided. However, this estimate does not have to be exact but should be a good approximation of the cost. Kindly use [this budget template](https://bit.ly/3SmTFQa) as a guide to prepare your budget estimate in your local currency.
 
 > For Non-Nigerians, please prepare your budget invoice in your local currency and USD using the exchange rate that correlates with your local withdrawal method (e.g, PayPal).
 

@@ -42,7 +42,7 @@ _Tell us how Open Source Community Africa can help with this event._
 **Before you post the issue**: 
 - [ ] You have followed the issue title format.
 - [ ] You have applied the correct labels (Country, Type of Event, Requests).
-- [ ] You have created a budget for your event using [this template](https://docs.google.com/document/d/1yXRG1sqZSpsU7OhHQhzCDzBHkeTUVgVRlscYvkNGNLg) (if you need sponsorship).
+- [ ] You have created a budget for your event using [this template](https://bit.ly/3SmTFQa) (if you need sponsorship).
 - [ ] You have completed the [request form](https://bit.ly/osca-cl-request) (if you need sponsorship).
 
 **Before the event**: 
