@@ -1,6 +1,6 @@
 # Event Budget 💰
 
-This document outlines the budget requirements for all chapter activities. Kindly ensure to read the [expense guidelines](./expenses.md) before proceeding.
+This document outlines the budget requirements for all chapter activities. Please make sure you read the [expense guidelines](./expenses.md) before proceeding.
 
 ## ⚠️ Important Notes
 
@@ -24,8 +24,10 @@ These are the categories of events by estimated number of attendees for each cha
 ## Type of Events
 
 - Virtual events.
-- Physical events.
-- Open Source Festival Extended (OSFX).
+- Open Source Festival Extended (C2).
+- Physical events (C3).
+
+Kindly refer to the [calendar doc](./calendar.md) for more details on the breakdown of the Campaign Events for chapters.
 
 ### Budget (C2 Physical Event)
 
