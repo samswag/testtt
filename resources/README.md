@@ -61,6 +61,8 @@ A curated list of useful links, tools, and resources to help you become a succes
 - [tl;dv.io | AI Meeting Notetaker](https://tldv.io)
 - [OBS Studio](https://obsproject.com)
 - [QuickTime Player (Mac)](https://support.apple.com/en-ng/106375)
+- [Flonnect (Chrome/Edge extension)](https://flonnect.com)
+- [SimpleScreenRecorder (Linux Only)](https://www.maartenbaert.be/simplescreenrecorder)
 
 ## Event Banner Design Tools
 
