@@ -37,7 +37,7 @@ OSCA Chapter Leads will use this repository for:
 3. [Expense Guidelines](./docs/expenses.md).
 4. [Event Budget Guidelines](./docs/event-budget.md).
 5. [Budget Template](https://bit.ly/3SmTFQa).
-6. [Calendar](./docs/calendar.md).
+6. [Events Calendar](./docs/calendar.md).
 7. [Post Event Template](./docs/post-event-template.md).
 8. [Resources](./resources/README.md).
 
